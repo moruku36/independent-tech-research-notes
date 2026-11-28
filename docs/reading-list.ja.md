@@ -11,6 +11,7 @@
 
 - [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.ja.md) — 歴史家の事例報告。候補の発見、アーカイブの追跡、人による原資料照合。
 - [Bill Gates氏が語るコーディングAIと重み公開のガバナンス](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.ja.md) — インタビュー報道。コーディング能力の見立て、重要ソフトウェアの防御、モデル公開の監督。
+- [MCPで実行中の離散要素シミュレーションを観測・操作する](../surveys/llm-infrastructure/2026-mcp-live-discrete-element-simulation.ja.md) — arXiv v1。PFC・YADEとの接続、校正の許容誤差、評価範囲。
 
 ## 2026-11-28追加
 

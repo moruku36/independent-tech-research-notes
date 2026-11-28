@@ -9,6 +9,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 - [From an anonymous 1808 sketchbook to the Chabot hypothesis](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.md)
 - [Bill Gates on coding agents and governance of open-weight AI](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.md)
+- [MCP tools for inspecting and steering live discrete element simulations](../surveys/llm-infrastructure/2026-mcp-live-discrete-element-simulation.md)
 
 ## 2026-11-28
 
