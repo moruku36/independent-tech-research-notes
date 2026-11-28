@@ -11,6 +11,7 @@
 
 - [From an anonymous 1808 sketchbook to the Chabot hypothesis](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.md) — Historian’s case report. Candidate generation, archival follow-up, and human verification.
 - [Bill Gates on coding agents and governance of open-weight AI](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.md) — Interview coverage. Coding capability claims, software hardening, and model-release oversight.
+- [MCP tools for inspecting and steering live discrete element simulations](../surveys/llm-infrastructure/2026-mcp-live-discrete-element-simulation.md) — arXiv v1. Live PFC and YADE sessions, calibration tolerances, and evaluation limits.
 
 ## Added 2026-11-28
 

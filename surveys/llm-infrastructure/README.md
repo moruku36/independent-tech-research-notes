@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-11-29
+
+- [MCP tools for inspecting and steering live discrete element simulations](2026-mcp-live-discrete-element-simulation.md) — arXiv v1. Live PFC and YADE sessions, calibration tolerances, and evaluation limits.
+
 ## Added 2026-11-28
 
 - [TimeTravelContainer for live forking of stateful tool sessions](2026-timetravelcontainer-live-forking.md) — arXiv v1. Copy-on-write forks, clone readiness, and fixed EDA workload timings.

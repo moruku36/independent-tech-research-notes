@@ -9,6 +9,7 @@
 
 - [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.ja.md)
 - [Bill Gates氏が語るコーディングAIと重み公開のガバナンス](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.ja.md)
+- [MCPで実行中の離散要素シミュレーションを観測・操作する](../surveys/llm-infrastructure/2026-mcp-live-discrete-element-simulation.ja.md)
 
 ## 2026-11-28
 
