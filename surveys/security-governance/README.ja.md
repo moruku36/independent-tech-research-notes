@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-11-29追加
+
+- [Bill Gates氏が語るコーディングAIと重み公開のガバナンス](2026-bill-gates-coding-ai-open-weights-governance.ja.md) — インタビュー報道。コーディング能力の見立て、重要ソフトウェアの防御、モデル公開の監督。
+
 ## 2026-11-26追加
 
 - [Ignite 2026のAzureデータベースセキュリティ更新](2026-azure-database-security-ignite.ja.md) — Microsoftの発表と公式資料。提供段階、鍵とIDの範囲、ネットワーク切り替え。

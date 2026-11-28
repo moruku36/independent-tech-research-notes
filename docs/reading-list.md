@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-11-29
+
+- [From an anonymous 1808 sketchbook to the Chabot hypothesis](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.md) — Historian’s case report. Candidate generation, archival follow-up, and human verification.
+- [Bill Gates on coding agents and governance of open-weight AI](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.md) — Interview coverage. Coding capability claims, software hardening, and model-release oversight.
+
 ## Added 2026-11-28
 
 - [Construct22: a fictional group chat as AI-generated self-portrait](../surveys/human-ai-collaboration/2026-construct22-fictional-ai-group-chat.md) — Creative prompt and example. Personalization, fictional dialogue, and the scope of the evidence.

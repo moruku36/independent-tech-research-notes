@@ -7,6 +7,11 @@
 
 
 
+## 2026-11-29追加
+
+- [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.ja.md) — 歴史家の事例報告。候補の発見、アーカイブの追跡、人による原資料照合。
+- [Bill Gates氏が語るコーディングAIと重み公開のガバナンス](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.ja.md) — インタビュー報道。コーディング能力の見立て、重要ソフトウェアの防御、モデル公開の監督。
+
 ## 2026-11-28追加
 
 - [Construct22：架空のグループチャットで描くAIの人物像](../surveys/human-ai-collaboration/2026-construct22-fictional-ai-group-chat.ja.md) — 創作プロンプトと出力例。個人化、架空の会話、根拠の範囲。

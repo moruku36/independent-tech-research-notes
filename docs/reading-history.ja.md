@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-11-29
+
+- [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.ja.md)
+- [Bill Gates氏が語るコーディングAIと重み公開のガバナンス](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.ja.md)
+
 ## 2026-11-28
 
 - [Construct22：架空のグループチャットで描くAIの人物像](../surveys/human-ai-collaboration/2026-construct22-fictional-ai-group-chat.ja.md)
