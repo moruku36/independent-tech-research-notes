@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-11-29
+
+- [Bill Gates on coding agents and governance of open-weight AI](2026-bill-gates-coding-ai-open-weights-governance.md) — Interview coverage. Coding capability claims, software hardening, and model-release oversight.
+
 ## Added 2026-11-26
 
 - [Azure database security at Ignite 2026](2026-azure-database-security-ignite.md) — Microsoft launch and technical docs. Availability, key and identity scope, and networking cutover.

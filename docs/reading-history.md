@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-11-29
+
+- [From an anonymous 1808 sketchbook to the Chabot hypothesis](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.md)
+- [Bill Gates on coding agents and governance of open-weight AI](../surveys/security-governance/2026-bill-gates-coding-ai-open-weights-governance.md)
+
 ## 2026-11-28
 
 - [Construct22: a fictional group chat as AI-generated self-portrait](../surveys/human-ai-collaboration/2026-construct22-fictional-ai-group-chat.md)
