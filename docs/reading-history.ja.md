@@ -11,6 +11,8 @@
 - [Tiny SFOで見る空港のライブ表示と時刻表からの推定](../surveys/articles/2026-tiny-sfo-live-airport-visualization.ja.md)
 - [Feynmanの「computer disease」に見る道具への没頭と作業の監督](../surveys/articles/2020-feynman-computer-disease.ja.md)
 - [rustcの新しいトレイトソルバーとキャッシュを再利用できる条件](../surveys/articles/2026-rustc-next-trait-solver-optimization.ja.md)
+- [DeepBinaryにおけるAIの脆弱性報告の評価と集計](../surveys/agent-safety/2026-deepbinary-benchmark-evidence-and-scoring.ja.md)
+- [OKFによるエピソード検索とセッションをまたぐ手続き記憶](../surveys/human-ai-collaboration/2026-okf-procedure-memory-hiring-assistants.ja.md)
 
 ## 2026-11-29
 
