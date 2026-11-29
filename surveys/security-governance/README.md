@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-11-30
+
+- [Hirundo’s matched-pair audit of geographic bias in decision models](2026-hirundo-decision-model-matched-pair-bias.md) — Vendor evaluation. Matched requests, changes in restriction scores, and regression checks.
+
 ## Added 2026-11-29
 
 - [Bill Gates on coding agents and governance of open-weight AI](2026-bill-gates-coding-ai-open-weights-governance.md) — Interview coverage. Coding capability claims, software hardening, and model-release oversight.

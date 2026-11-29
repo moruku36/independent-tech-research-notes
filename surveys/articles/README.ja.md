@@ -5,6 +5,12 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-11-30追加
+
+- [Tiny SFOで見る空港のライブ表示と時刻表からの推定](2026-tiny-sfo-live-airport-visualization.ja.md) — ブラウザーで動く個人制作。交通データの出典と推定値の区別。
+- [Feynmanの「computer disease」に見る道具への没頭と作業の監督](2020-feynman-computer-disease.ja.md) — Adafruitが紹介した回想録の一節。道具の探究と本来の作業への注意配分。
+- [rustcの新しいトレイトソルバーとキャッシュを再利用できる条件](2026-rustc-next-trait-solver-optimization.ja.md) — コンパイラ開発者による解説。問い合わせの正準化、不透明型、クレートの計測。
+
 ## 2026-11-28追加
 
 - [AI支援でセルフホスティングの試行と運用を続けやすくする](2026-jan-lukas-else-ai-assisted-self-hosting.ja.md) — 個人の実践記録。Gitで管理する構成、更新の自動化、保守の負担。

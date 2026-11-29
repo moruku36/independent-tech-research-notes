@@ -5,6 +5,13 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-11-30
+
+- [Hirundo’s matched-pair audit of geographic bias in decision models](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.md)
+- [Tiny SFO as a browser visualization of a changing airport](../surveys/articles/2026-tiny-sfo-live-airport-visualization.md)
+- [Feynman’s “computer disease” anecdote about attention and tooling](../surveys/articles/2020-feynman-computer-disease.md)
+- [Rustc’s next trait solver and when a cached answer can be reused](../surveys/articles/2026-rustc-next-trait-solver-optimization.md)
+
 ## 2026-11-29
 
 - [From an anonymous 1808 sketchbook to the Chabot hypothesis](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.md)
