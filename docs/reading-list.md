@@ -13,6 +13,8 @@
 - [Tiny SFO as a browser visualization of a changing airport](../surveys/articles/2026-tiny-sfo-live-airport-visualization.md) — Interactive project. Multiple transport data sources and an explicit estimate boundary.
 - [Feynman’s “computer disease” anecdote about attention and tooling](../surveys/articles/2020-feynman-computer-disease.md) — Book excerpt shared by Adafruit. Exploratory tool work and oversight of the main task.
 - [Rustc’s next trait solver and when a cached answer can be reused](../surveys/articles/2026-rustc-next-trait-solver-optimization.md) — Compiler maintainer’s write-up. Canonical queries, opaque types, and crate-level timing.
+- [DeepBinary and the evaluation of AI-generated vulnerability reports](../surveys/agent-safety/2026-deepbinary-benchmark-evidence-and-scoring.md) — arXiv v1. Counting units, automated adjudication, and the scope of bounty estimates.
+- [OKF episode retrieval and Procedure Memory across assistant sessions](../surveys/human-ai-collaboration/2026-okf-procedure-memory-hiring-assistants.md) — arXiv v1. Simulated preference inference, conversational turns, and PersonaMem-v2.
 
 ## Added 2026-11-29
 

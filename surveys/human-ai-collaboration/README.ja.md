@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-11-30追加
+
+- [OKFによるエピソード検索とセッションをまたぐ手続き記憶](2026-okf-procedure-memory-hiring-assistants.ja.md) — arXiv v1。模擬対話での選好推定、ターン数、PersonaMem-v2。
+
 ## 2026-11-29追加
 
 - [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](2026-humphries-astra-chabot-sketchbook.ja.md) — 歴史家の事例報告。候補の発見、アーカイブの追跡、人による原資料照合。

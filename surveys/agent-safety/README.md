@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-11-30
+
+- [DeepBinary and the evaluation of AI-generated vulnerability reports](2026-deepbinary-benchmark-evidence-and-scoring.md) — arXiv v1. Counting units, automated adjudication, and the scope of bounty estimates.
+
 ## Added 2026-11-28
 
 - [Apertus red-teaming: confidentiality across languages and reasoning modes](2026-apertus-llm-confidentiality-reasoning.md) — Preprint v1. Synthetic-record disclosure, reasoning traces, and post-training comparisons.

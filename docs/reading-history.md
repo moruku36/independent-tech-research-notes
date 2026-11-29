@@ -11,6 +11,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [Tiny SFO as a browser visualization of a changing airport](../surveys/articles/2026-tiny-sfo-live-airport-visualization.md)
 - [Feynman’s “computer disease” anecdote about attention and tooling](../surveys/articles/2020-feynman-computer-disease.md)
 - [Rustc’s next trait solver and when a cached answer can be reused](../surveys/articles/2026-rustc-next-trait-solver-optimization.md)
+- [DeepBinary and the evaluation of AI-generated vulnerability reports](../surveys/agent-safety/2026-deepbinary-benchmark-evidence-and-scoring.md)
+- [OKF episode retrieval and Procedure Memory across assistant sessions](../surveys/human-ai-collaboration/2026-okf-procedure-memory-hiring-assistants.md)
 
 ## 2026-11-29
 

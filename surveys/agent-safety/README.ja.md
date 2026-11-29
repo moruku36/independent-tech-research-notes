@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-11-30追加
+
+- [DeepBinaryにおけるAIの脆弱性報告の評価と集計](2026-deepbinary-benchmark-evidence-and-scoring.ja.md) — arXiv v1。集計単位、モデルによる判定、推定報奨額の範囲。
+
 ## 2026-11-28追加
 
 - [Apertusのレッドチーミング：多言語・推論モードでの機密性評価](2026-apertus-llm-confidentiality-reasoning.ja.md) — プレプリントv1。合成レコードの漏えい、推論トレース、後学習段階の比較。

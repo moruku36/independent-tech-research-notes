@@ -13,6 +13,8 @@
 - [Tiny SFOで見る空港のライブ表示と時刻表からの推定](../surveys/articles/2026-tiny-sfo-live-airport-visualization.ja.md) — ブラウザーで動く個人制作。交通データの出典と推定値の区別。
 - [Feynmanの「computer disease」に見る道具への没頭と作業の監督](../surveys/articles/2020-feynman-computer-disease.ja.md) — Adafruitが紹介した回想録の一節。道具の探究と本来の作業への注意配分。
 - [rustcの新しいトレイトソルバーとキャッシュを再利用できる条件](../surveys/articles/2026-rustc-next-trait-solver-optimization.ja.md) — コンパイラ開発者による解説。問い合わせの正準化、不透明型、クレートの計測。
+- [DeepBinaryにおけるAIの脆弱性報告の評価と集計](../surveys/agent-safety/2026-deepbinary-benchmark-evidence-and-scoring.ja.md) — arXiv v1。集計単位、モデルによる判定、推定報奨額の範囲。
+- [OKFによるエピソード検索とセッションをまたぐ手続き記憶](../surveys/human-ai-collaboration/2026-okf-procedure-memory-hiring-assistants.ja.md) — arXiv v1。模擬対話での選好推定、ターン数、PersonaMem-v2。
 
 ## 2026-11-29追加
 

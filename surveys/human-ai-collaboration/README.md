@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-11-30
+
+- [OKF episode retrieval and Procedure Memory across assistant sessions](2026-okf-procedure-memory-hiring-assistants.md) — arXiv v1. Simulated preference inference, conversational turns, and PersonaMem-v2.
+
 ## Added 2026-11-29
 
 - [From an anonymous 1808 sketchbook to the Chabot hypothesis](2026-humphries-astra-chabot-sketchbook.md) — Historian’s case report. Candidate generation, archival follow-up, and human verification.
