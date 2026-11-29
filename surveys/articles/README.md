@@ -5,6 +5,12 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-11-30
+
+- [Tiny SFO as a browser visualization of a changing airport](2026-tiny-sfo-live-airport-visualization.md) — Interactive project. Multiple transport data sources and an explicit estimate boundary.
+- [Feynman’s “computer disease” anecdote about attention and tooling](2020-feynman-computer-disease.md) — Book excerpt shared by Adafruit. Exploratory tool work and oversight of the main task.
+- [Rustc’s next trait solver and when a cached answer can be reused](2026-rustc-next-trait-solver-optimization.md) — Compiler maintainer’s write-up. Canonical queries, opaque types, and crate-level timing.
+
 ## Added 2026-11-28
 
 - [AI-assisted self-hosting with versioned infrastructure](2026-jan-lukas-else-ai-assisted-self-hosting.md) — Practitioner account. Git-managed configuration, update automation, and maintenance tradeoffs.

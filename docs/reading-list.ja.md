@@ -7,6 +7,13 @@
 
 
 
+## 2026-11-30追加
+
+- [Hirundoによる判定モデルの地域バイアス評価](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.ja.md) — ベンダー評価。対応のある依頼、制限スコアの差、回帰評価。
+- [Tiny SFOで見る空港のライブ表示と時刻表からの推定](../surveys/articles/2026-tiny-sfo-live-airport-visualization.ja.md) — ブラウザーで動く個人制作。交通データの出典と推定値の区別。
+- [Feynmanの「computer disease」に見る道具への没頭と作業の監督](../surveys/articles/2020-feynman-computer-disease.ja.md) — Adafruitが紹介した回想録の一節。道具の探究と本来の作業への注意配分。
+- [rustcの新しいトレイトソルバーとキャッシュを再利用できる条件](../surveys/articles/2026-rustc-next-trait-solver-optimization.ja.md) — コンパイラ開発者による解説。問い合わせの正準化、不透明型、クレートの計測。
+
 ## 2026-11-29追加
 
 - [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.ja.md) — 歴史家の事例報告。候補の発見、アーカイブの追跡、人による原資料照合。

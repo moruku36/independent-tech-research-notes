@@ -5,6 +5,13 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-11-30
+
+- [Hirundoによる判定モデルの地域バイアス評価](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.ja.md)
+- [Tiny SFOで見る空港のライブ表示と時刻表からの推定](../surveys/articles/2026-tiny-sfo-live-airport-visualization.ja.md)
+- [Feynmanの「computer disease」に見る道具への没頭と作業の監督](../surveys/articles/2020-feynman-computer-disease.ja.md)
+- [rustcの新しいトレイトソルバーとキャッシュを再利用できる条件](../surveys/articles/2026-rustc-next-trait-solver-optimization.ja.md)
+
 ## 2026-11-29
 
 - [1808年の匿名スケッチ帳からシャボ子爵の仮説へ](../surveys/human-ai-collaboration/2026-humphries-astra-chabot-sketchbook.ja.md)

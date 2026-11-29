@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-11-30追加
+
+- [Hirundoによる判定モデルの地域バイアス評価](2026-hirundo-decision-model-matched-pair-bias.ja.md) — ベンダー評価。対応のある依頼、制限スコアの差、回帰評価。
+
 ## 2026-11-29追加
 
 - [Bill Gates氏が語るコーディングAIと重み公開のガバナンス](2026-bill-gates-coding-ai-open-weights-governance.ja.md) — インタビュー報道。コーディング能力の見立て、重要ソフトウェアの防御、モデル公開の監督。
