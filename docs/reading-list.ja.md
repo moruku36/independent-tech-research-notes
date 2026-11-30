@@ -17,6 +17,7 @@
 - [人による制御を保つためのOpenAIの能力しきい値案](../surveys/agent-safety/2026-openai-human-control-superintelligence-standards.ja.md) — 企業の方針文書。能力上限、安全対策の証明、監視可能性、未定事項。
 - [AWS GovCloudでのClaude Mythos 5.2の利用条件](../surveys/security-governance/2026-anthropic-mythos-52-bedrock-govcloud-access.ja.md) — AnthropicとAWSの発表。モデル提供、組織の利用資格、責任共有。
 - [Google Agent Retrievalのマネージド取り込みと出典位置付き検索](../surveys/llm-infrastructure/2026-google-agent-retrieval-searchdocuments.ja.md) — Google公式記事とAPI文書。自動解析、ハイブリッド検索、出典の位置情報。
+- [エージェントスウォームと共有ボードでの協調](../surveys/coding-agents/2026-philipp-schmid-agent-swarms.ja.md) — 技術解説と製品文書。ピア間の協調、作業領域の既定値、ベンチマークの限界。
 
 ## 2026-11-30追加
 

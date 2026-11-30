@@ -15,6 +15,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [OpenAI’s proposal for capability thresholds and human control](../surveys/agent-safety/2026-openai-human-control-superintelligence-standards.md)
 - [Claude Mythos 5.2 access for verified defenders in AWS GovCloud](../surveys/security-governance/2026-anthropic-mythos-52-bedrock-govcloud-access.md)
 - [Google Agent Retrieval’s managed ingestion and source-linked search](../surveys/llm-infrastructure/2026-google-agent-retrieval-searchdocuments.md)
+- [Agent swarms and coordination through a shared board](../surveys/coding-agents/2026-philipp-schmid-agent-swarms.md)
 
 ## 2026-11-30
 
