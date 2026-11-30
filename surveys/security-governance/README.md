@@ -4,6 +4,11 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-01
+
+- [Banned From Google and continuity when one identity is unavailable](2026-bannedfromgoogle-account-continuity.md) — Independent guide with official context. Sign-in dependencies, appeals, and data portability.
+- [What Cloudflare Radar measures about post-quantum TLS](2026-cloudflare-radar-post-quantum-tls.md) — Public dashboard and official methodology. Request share, origin support, and aggregation scope.
+
 ## Added 2026-11-30
 
 - [Hirundo’s matched-pair audit of geographic bias in decision models](2026-hirundo-decision-model-matched-pair-bias.md) — Vendor evaluation. Matched requests, changes in restriction scores, and regression checks.

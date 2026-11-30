@@ -4,6 +4,10 @@
 
 障害注入、復旧判定、実験の安全・協調を扱う論文。
 
+## 2026-12-01追加
+
+- [通常のデプロイでフェイルオーバーを使う](2026-cane-failover-in-regular-operations.ja.md) — 実務記事。待機系の構成ずれ、切替後の容量、障害検知の試験。
+
 ## 2026-11-28追加
 
 - [Amazon Cognito Plusの99.99% SLAとアプリ側の可用性計測](2026-aws-cognito-plus-availability-sla.ja.md) — AWS公式ブログとSLA。リージョン別の計測、過去実績の集計、アプリの可用性。

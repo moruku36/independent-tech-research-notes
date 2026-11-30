@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-01追加
+
+- [Joshua WolkとClaudeによる準惑星候補の探索](2026-wolk-claude-rubin-dwarf-planet-candidate.ja.md) — 当事者の事例報告。過去画像の再検出、軌道の整合性、候補としての位置づけ。
+
 ## 2026-11-30追加
 
 - [OKFによるエピソード検索とセッションをまたぐ手続き記憶](2026-okf-procedure-memory-hiring-assistants.ja.md) — arXiv v1。模擬対話での選好推定、ターン数、PersonaMem-v2。

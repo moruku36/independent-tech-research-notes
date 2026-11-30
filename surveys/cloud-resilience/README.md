@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-01
+
+- [Practicing failover during ordinary deployments](2026-cane-failover-in-regular-operations.md) — Practitioner article. Standby drift, surviving capacity, and failure detection tests.
+
 ## Added 2026-11-28
 
 - [Amazon Cognito Plus: the 99.99% availability SLA and application monitoring](2026-aws-cognito-plus-availability-sla.md) — AWS Security Blog and SLA. Regional measurement, historical aggregation, and application-level availability.

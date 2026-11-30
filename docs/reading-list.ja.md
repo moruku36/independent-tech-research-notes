@@ -7,6 +7,13 @@
 
 
 
+## 2026-12-01追加
+
+- [Banned From Googleで考えるアカウント停止時の継続性](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.ja.md) — 独立ガイドとGoogle公式情報。ログイン依存、異議申し立て、データ持ち出し。
+- [Joshua WolkとClaudeによる準惑星候補の探索](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.ja.md) — 当事者の事例報告。過去画像の再検出、軌道の整合性、候補としての位置づけ。
+- [通常のデプロイでフェイルオーバーを使う](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.ja.md) — 実務記事。待機系の構成ずれ、切替後の容量、障害検知の試験。
+- [Cloudflare Radarの耐量子TLS指標が測る範囲](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.ja.md) — 公開ダッシュボードと公式資料。リクエスト比率、オリジン対応、集計範囲。
+
 ## 2026-11-30追加
 
 - [Hirundoによる判定モデルの地域バイアス評価](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.ja.md) — ベンダー評価。対応のある依頼、制限スコアの差、回帰評価。
