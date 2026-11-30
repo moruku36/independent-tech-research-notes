@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-01
+
+- [Agent swarms and coordination through a shared board](2026-philipp-schmid-agent-swarms.md) — Practitioner explainer and product docs. Peer coordination, workspace defaults, and benchmark limits.
+
 ## Added 2026-11-28
 
 - [Algomatic’s prototype-led AI development and supervised automation](2026-algomatic-ai-driven-development-organizations.md) — Architecture Conference talk. Early feedback, coded workflows, human oversight, and PR metrics.

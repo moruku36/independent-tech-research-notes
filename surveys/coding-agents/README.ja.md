@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-01追加
+
+- [エージェントスウォームと共有ボードでの協調](2026-philipp-schmid-agent-swarms.ja.md) — 技術解説と製品文書。ピア間の協調、作業領域の既定値、ベンチマークの限界。
+
 ## 2026-11-28追加
 
 - [Algomaticのプロトタイプ起点のAI駆動開発と人による監督](2026-algomatic-ai-driven-development-organizations.ja.md) — アーキテクチャConference講演。早期の認識合わせ、ワークフロー、人の監督、PR指標。

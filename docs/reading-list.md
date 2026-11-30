@@ -17,6 +17,7 @@
 - [OpenAI’s proposal for capability thresholds and human control](../surveys/agent-safety/2026-openai-human-control-superintelligence-standards.md) — Company policy essay. Evolving limits, safeguards, monitorability, and evidence gaps.
 - [Claude Mythos 5.2 access for verified defenders in AWS GovCloud](../surveys/security-governance/2026-anthropic-mythos-52-bedrock-govcloud-access.md) — Anthropic and AWS announcements. Model availability, organizational eligibility, and shared responsibility.
 - [Google Agent Retrieval’s managed ingestion and source-linked search](../surveys/llm-infrastructure/2026-google-agent-retrieval-searchdocuments.md) — Google Developers Blog and API docs. Managed parsing, hybrid retrieval, and citation coordinates.
+- [Agent swarms and coordination through a shared board](../surveys/coding-agents/2026-philipp-schmid-agent-swarms.md) — Practitioner explainer and product docs. Peer coordination, workspace defaults, and benchmark limits.
 
 ## Added 2026-11-30
 
