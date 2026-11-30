@@ -4,6 +4,11 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-01追加
+
+- [Banned From Googleで考えるアカウント停止時の継続性](2026-bannedfromgoogle-account-continuity.ja.md) — 独立ガイドとGoogle公式情報。ログイン依存、異議申し立て、データ持ち出し。
+- [Cloudflare Radarの耐量子TLS指標が測る範囲](2026-cloudflare-radar-post-quantum-tls.ja.md) — 公開ダッシュボードと公式資料。リクエスト比率、オリジン対応、集計範囲。
+
 ## 2026-11-30追加
 
 - [Hirundoによる判定モデルの地域バイアス評価](2026-hirundo-decision-model-matched-pair-bias.ja.md) — ベンダー評価。対応のある依頼、制限スコアの差、回帰評価。

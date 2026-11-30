@@ -7,6 +7,13 @@
 
 
 
+## Added 2026-12-01
+
+- [Banned From Google and continuity when one identity is unavailable](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.md) — Independent guide with official context. Sign-in dependencies, appeals, and data portability.
+- [Joshua Wolk’s Claude-assisted search for a dwarf planet candidate](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.md) — First-person case report. Archival precovery, orbit consistency, and provisional classification.
+- [Practicing failover during ordinary deployments](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.md) — Practitioner article. Standby drift, surviving capacity, and failure detection tests.
+- [What Cloudflare Radar measures about post-quantum TLS](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.md) — Public dashboard and official methodology. Request share, origin support, and aggregation scope.
+
 ## Added 2026-11-30
 
 - [Hirundo’s matched-pair audit of geographic bias in decision models](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.md) — Vendor evaluation. Matched requests, changes in restriction scores, and regression checks.

@@ -5,6 +5,13 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-01
+
+- [Banned From Google and continuity when one identity is unavailable](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.md)
+- [Joshua Wolk’s Claude-assisted search for a dwarf planet candidate](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.md)
+- [Practicing failover during ordinary deployments](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.md)
+- [What Cloudflare Radar measures about post-quantum TLS](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.md)
+
 ## 2026-11-30
 
 - [Hirundo’s matched-pair audit of geographic bias in decision models](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.md)

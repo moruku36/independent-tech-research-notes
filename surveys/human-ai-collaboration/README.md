@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-01
+
+- [Joshua Wolk’s Claude-assisted search for a dwarf planet candidate](2026-wolk-claude-rubin-dwarf-planet-candidate.md) — First-person case report. Archival precovery, orbit consistency, and provisional classification.
+
 ## Added 2026-11-30
 
 - [OKF episode retrieval and Procedure Memory across assistant sessions](2026-okf-procedure-memory-hiring-assistants.md) — arXiv v1. Simulated preference inference, conversational turns, and PersonaMem-v2.

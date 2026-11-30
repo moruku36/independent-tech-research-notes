@@ -5,6 +5,13 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-01
+
+- [Banned From Googleで考えるアカウント停止時の継続性](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.ja.md)
+- [Joshua WolkとClaudeによる準惑星候補の探索](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.ja.md)
+- [通常のデプロイでフェイルオーバーを使う](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.ja.md)
+- [Cloudflare Radarの耐量子TLS指標が測る範囲](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.ja.md)
+
 ## 2026-11-30
 
 - [Hirundoによる判定モデルの地域バイアス評価](../surveys/security-governance/2026-hirundo-decision-model-matched-pair-bias.ja.md)
