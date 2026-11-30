@@ -11,6 +11,10 @@
 - [Joshua WolkとClaudeによる準惑星候補の探索](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.ja.md)
 - [通常のデプロイでフェイルオーバーを使う](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.ja.md)
 - [Cloudflare Radarの耐量子TLS指標が測る範囲](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.ja.md)
+- [AWSのFDEコンピテンシーが評価するAI本番導入](../surveys/articles/2026-aws-forward-deployed-engineering-competency.ja.md)
+- [人による制御を保つためのOpenAIの能力しきい値案](../surveys/agent-safety/2026-openai-human-control-superintelligence-standards.ja.md)
+- [AWS GovCloudでのClaude Mythos 5.2の利用条件](../surveys/security-governance/2026-anthropic-mythos-52-bedrock-govcloud-access.ja.md)
+- [Google Agent Retrievalのマネージド取り込みと出典位置付き検索](../surveys/llm-infrastructure/2026-google-agent-retrieval-searchdocuments.ja.md)
 
 ## 2026-11-30
 

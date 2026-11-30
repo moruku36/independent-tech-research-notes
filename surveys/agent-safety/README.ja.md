@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-01追加
+
+- [人による制御を保つためのOpenAIの能力しきい値案](2026-openai-human-control-superintelligence-standards.ja.md) — 企業の方針文書。能力上限、安全対策の証明、監視可能性、未定事項。
+
 ## 2026-11-30追加
 
 - [DeepBinaryにおけるAIの脆弱性報告の評価と集計](2026-deepbinary-benchmark-evidence-and-scoring.ja.md) — arXiv v1。集計単位、モデルによる判定、推定報奨額の範囲。
