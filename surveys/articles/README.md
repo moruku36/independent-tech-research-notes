@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-01
+
+- [AWS Forward Deployed Engineering Competency for production AI delivery](2026-aws-forward-deployed-engineering-competency.md) — AWS Partner Network launch. Partner requirements, embedded delivery, and handover.
+
 ## Added 2026-11-30
 
 - [Tiny SFO as a browser visualization of a changing airport](2026-tiny-sfo-live-airport-visualization.md) — Interactive project. Multiple transport data sources and an explicit estimate boundary.

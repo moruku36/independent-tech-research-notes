@@ -13,6 +13,10 @@
 - [Joshua Wolk’s Claude-assisted search for a dwarf planet candidate](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.md) — First-person case report. Archival precovery, orbit consistency, and provisional classification.
 - [Practicing failover during ordinary deployments](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.md) — Practitioner article. Standby drift, surviving capacity, and failure detection tests.
 - [What Cloudflare Radar measures about post-quantum TLS](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.md) — Public dashboard and official methodology. Request share, origin support, and aggregation scope.
+- [AWS Forward Deployed Engineering Competency for production AI delivery](../surveys/articles/2026-aws-forward-deployed-engineering-competency.md) — AWS Partner Network launch. Partner requirements, embedded delivery, and handover.
+- [OpenAI’s proposal for capability thresholds and human control](../surveys/agent-safety/2026-openai-human-control-superintelligence-standards.md) — Company policy essay. Evolving limits, safeguards, monitorability, and evidence gaps.
+- [Claude Mythos 5.2 access for verified defenders in AWS GovCloud](../surveys/security-governance/2026-anthropic-mythos-52-bedrock-govcloud-access.md) — Anthropic and AWS announcements. Model availability, organizational eligibility, and shared responsibility.
+- [Google Agent Retrieval’s managed ingestion and source-linked search](../surveys/llm-infrastructure/2026-google-agent-retrieval-searchdocuments.md) — Google Developers Blog and API docs. Managed parsing, hybrid retrieval, and citation coordinates.
 
 ## Added 2026-11-30
 

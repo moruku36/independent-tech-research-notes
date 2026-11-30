@@ -11,6 +11,10 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [Joshua Wolk’s Claude-assisted search for a dwarf planet candidate](../surveys/human-ai-collaboration/2026-wolk-claude-rubin-dwarf-planet-candidate.md)
 - [Practicing failover during ordinary deployments](../surveys/cloud-resilience/2026-cane-failover-in-regular-operations.md)
 - [What Cloudflare Radar measures about post-quantum TLS](../surveys/security-governance/2026-cloudflare-radar-post-quantum-tls.md)
+- [AWS Forward Deployed Engineering Competency for production AI delivery](../surveys/articles/2026-aws-forward-deployed-engineering-competency.md)
+- [OpenAI’s proposal for capability thresholds and human control](../surveys/agent-safety/2026-openai-human-control-superintelligence-standards.md)
+- [Claude Mythos 5.2 access for verified defenders in AWS GovCloud](../surveys/security-governance/2026-anthropic-mythos-52-bedrock-govcloud-access.md)
+- [Google Agent Retrieval’s managed ingestion and source-linked search](../surveys/llm-infrastructure/2026-google-agent-retrieval-searchdocuments.md)
 
 ## 2026-11-30
 

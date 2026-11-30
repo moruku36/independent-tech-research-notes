@@ -5,6 +5,10 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-12-01追加
+
+- [AWSのFDEコンピテンシーが評価するAI本番導入](2026-aws-forward-deployed-engineering-competency.ja.md) — AWS Partner Networkの発表。パートナー要件、顧客チームとの協働、運用引き継ぎ。
+
 ## 2026-11-30追加
 
 - [Tiny SFOで見る空港のライブ表示と時刻表からの推定](2026-tiny-sfo-live-airport-visualization.ja.md) — ブラウザーで動く個人制作。交通データの出典と推定値の区別。

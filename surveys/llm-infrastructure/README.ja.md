@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-01追加
+
+- [Google Agent Retrievalのマネージド取り込みと出典位置付き検索](2026-google-agent-retrieval-searchdocuments.ja.md) — Google公式記事とAPI文書。自動解析、ハイブリッド検索、出典の位置情報。
+
 ## 2026-11-29追加
 
 - [MCPで実行中の離散要素シミュレーションを観測・操作する](2026-mcp-live-discrete-element-simulation.ja.md) — arXiv v1。PFC・YADEとの接続、校正の許容誤差、評価範囲。

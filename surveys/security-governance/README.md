@@ -8,6 +8,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 - [Banned From Google and continuity when one identity is unavailable](2026-bannedfromgoogle-account-continuity.md) — Independent guide with official context. Sign-in dependencies, appeals, and data portability.
 - [What Cloudflare Radar measures about post-quantum TLS](2026-cloudflare-radar-post-quantum-tls.md) — Public dashboard and official methodology. Request share, origin support, and aggregation scope.
+- [Claude Mythos 5.2 access for verified defenders in AWS GovCloud](2026-anthropic-mythos-52-bedrock-govcloud-access.md) — Anthropic and AWS announcements. Model availability, organizational eligibility, and shared responsibility.
 
 ## Added 2026-11-30
 

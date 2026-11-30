@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-01
+
+- [OpenAI’s proposal for capability thresholds and human control](2026-openai-human-control-superintelligence-standards.md) — Company policy essay. Evolving limits, safeguards, monitorability, and evidence gaps.
+
 ## Added 2026-11-30
 
 - [DeepBinary and the evaluation of AI-generated vulnerability reports](2026-deepbinary-benchmark-evidence-and-scoring.md) — arXiv v1. Counting units, automated adjudication, and the scope of bounty estimates.
