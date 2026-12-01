@@ -4,6 +4,11 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-02
+
+- [ChainVul and root-cause evidence in vulnerability report assessment](2026-chainvul-root-cause-assessment.md) — arXiv v1. Reference annotations, agreement with human graders, and detection metrics.
+- [When discussion reduces opinion diversity in LLM agent groups](2026-multi-agent-opinion-homogenization.md) — arXiv v1. Solo controls, stance convergence, and the limits of prompt interventions.
+
 ## Added 2026-12-01
 
 - [OpenAI’s proposal for capability thresholds and human control](2026-openai-human-control-superintelligence-standards.md) — Company policy essay. Evolving limits, safeguards, monitorability, and evidence gaps.

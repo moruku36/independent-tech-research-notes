@@ -12,6 +12,11 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [NVIDIA GeoNeMo for Earth-observation agents](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.md)
 - [Google Antigravity for scientific data curation and citation verification](../surveys/human-ai-collaboration/2026-deepmind-antigravity-scientific-literature-verification.md)
 - [Paintress and Expedition-33 for remembering generated scene appearance](../surveys/generative-modeling/2026-paintress-expedition-33-world-memory.md)
+- [ChainVul and root-cause evidence in vulnerability report assessment](../surveys/agent-safety/2026-chainvul-root-cause-assessment.md)
+- [When discussion reduces opinion diversity in LLM agent groups](../surveys/agent-safety/2026-multi-agent-opinion-homogenization.md)
+- [AWS re:Invent 2026 on infrastructure and controls for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-infrastructure.md)
+- [AWS re:Invent 2026 on taking a web app from idea to deployment](../surveys/articles/2026-aws-reinvent-idea-to-app-developers.md)
+- [Amazon Ergo on Bedrock and as an open-weight model](../surveys/articles/2026-amazon-ergo-model-release.md)
 
 ## 2026-12-01
 

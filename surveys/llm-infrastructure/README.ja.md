@@ -8,6 +8,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 ## 2026-12-02追加
 
 - [地球観測エージェント向けのNVIDIA GeoNeMo](2026-nvidia-geonemo-earth-observation.ja.md) — NVIDIAとOvertureの発表。ツールの構成、地上・軌道上での用途、地図の出典。
+- [AWS re:Invent 2026で発表されたエージェントの基盤と統制](2026-aws-reinvent-agent-infrastructure.ja.md) — AWS公式の発表まとめ。モデル選択、実行時の権限、運用、タスク全体の性能。
 
 ## 2026-12-01追加
 

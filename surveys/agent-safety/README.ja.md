@@ -4,6 +4,11 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-02追加
+
+- [ChainVulで根本原因の注釈と脆弱性報告の採点を読む](2026-chainvul-root-cause-assessment.ja.md) — arXiv v1。参照注釈、人手採点との一致率、検出性能の指標。
+- [エージェント間の議論で意見のばらつきが縮む条件](2026-multi-agent-opinion-homogenization.ja.md) — arXiv v1。単独対照、立場の収束、プロンプトによる介入の限界。
+
 ## 2026-12-01追加
 
 - [人による制御を保つためのOpenAIの能力しきい値案](2026-openai-human-control-superintelligence-standards.ja.md) — 企業の方針文書。能力上限、安全対策の証明、監視可能性、未定事項。

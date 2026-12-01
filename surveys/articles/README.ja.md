@@ -8,6 +8,8 @@
 ## 2026-12-02追加
 
 - [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](2026-openai-aws-reinvent-bedrock-fde.ja.md) — 提携発表。Bedrockでの提供、条件付きクレジット、共同導入、承認の範囲。
+- [AWS re:Invent 2026の開発者向け発表とWebアプリの配備](2026-aws-reinvent-idea-to-app-developers.ja.md) — AWS公式の発表まとめ。Amplify、共有Kiro Crew、ローカルテスト、Web配備。
+- [Amazon Ergoのモデル仕様、Bedrockでの提供条件と評価](2026-amazon-ergo-model-release.ja.md) — Amazonのモデル発表とAWS文書。仕様、評価範囲、推論モード、ライセンス。
 
 ## 2026-12-01追加
 

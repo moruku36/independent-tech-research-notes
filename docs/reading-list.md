@@ -14,6 +14,11 @@
 - [NVIDIA GeoNeMo for Earth-observation agents](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.md) — NVIDIA and Overture announcements. Toolkit components, ground and orbital scope, and map provenance.
 - [Google Antigravity for scientific data curation and citation verification](../surveys/human-ai-collaboration/2026-deepmind-antigravity-scientific-literature-verification.md) — DeepMind release report. Source-linked extraction, reference checks, and claim verification.
 - [Paintress and Expedition-33 for remembering generated scene appearance](../surveys/generative-modeling/2026-paintress-expedition-33-world-memory.md) — arXiv v1. Executable geometry, 3D Gaussian appearance memory, and revisit evaluation.
+- [ChainVul and root-cause evidence in vulnerability report assessment](../surveys/agent-safety/2026-chainvul-root-cause-assessment.md) — arXiv v1. Reference annotations, agreement with human graders, and detection metrics.
+- [When discussion reduces opinion diversity in LLM agent groups](../surveys/agent-safety/2026-multi-agent-opinion-homogenization.md) — arXiv v1. Solo controls, stance convergence, and the limits of prompt interventions.
+- [AWS re:Invent 2026 on infrastructure and controls for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-infrastructure.md) — AWS launch roundup. Model routing, runtime policies, operations, and task-level performance.
+- [AWS re:Invent 2026 on taking a web app from idea to deployment](../surveys/articles/2026-aws-reinvent-idea-to-app-developers.md) — AWS launch roundup. Amplify, shared Kiro Crew, local emulation, and web deployment.
+- [Amazon Ergo on Bedrock and as an open-weight model](../surveys/articles/2026-amazon-ergo-model-release.md) — Amazon model release and AWS docs. Architecture, benchmark scope, serving modes, and licensing.
 
 ## Added 2026-12-01
 
