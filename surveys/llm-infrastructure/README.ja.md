@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-02追加
+
+- [地球観測エージェント向けのNVIDIA GeoNeMo](2026-nvidia-geonemo-earth-observation.ja.md) — NVIDIAとOvertureの発表。ツールの構成、地上・軌道上での用途、地図の出典。
+
 ## 2026-12-01追加
 
 - [Google Agent Retrievalのマネージド取り込みと出典位置付き検索](2026-google-agent-retrieval-searchdocuments.ja.md) — Google公式記事とAPI文書。自動解析、ハイブリッド検索、出典の位置情報。

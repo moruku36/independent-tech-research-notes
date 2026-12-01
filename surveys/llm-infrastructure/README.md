@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-02
+
+- [NVIDIA GeoNeMo for Earth-observation agents](2026-nvidia-geonemo-earth-observation.md) — NVIDIA and Overture announcements. Toolkit components, ground and orbital scope, and map provenance.
+
 ## Added 2026-12-01
 
 - [Google Agent Retrieval’s managed ingestion and source-linked search](2026-google-agent-retrieval-searchdocuments.md) — Google Developers Blog and API docs. Managed parsing, hybrid retrieval, and citation coordinates.
