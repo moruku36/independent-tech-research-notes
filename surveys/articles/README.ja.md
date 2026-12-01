@@ -5,6 +5,10 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-12-02追加
+
+- [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](2026-openai-aws-reinvent-bedrock-fde.ja.md) — 提携発表。Bedrockでの提供、条件付きクレジット、共同導入、承認の範囲。
+
 ## 2026-12-01追加
 
 - [AWSのFDEコンピテンシーが評価するAI本番導入](2026-aws-forward-deployed-engineering-competency.ja.md) — AWS Partner Networkの発表。パートナー要件、顧客チームとの協働、運用引き継ぎ。
