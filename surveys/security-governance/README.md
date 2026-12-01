@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-02
+
+- [Cloudflare’s assessment of lattice research and deployed post-quantum cryptography](2026-cloudflare-pqc-lattice-research-practical-security.md) — Vendor cryptographic assessment with NIST standards. Asymptotic results, practical parameters, and migration.
+
 ## Added 2026-12-01
 
 - [Banned From Google and continuity when one identity is unavailable](2026-bannedfromgoogle-account-continuity.md) — Independent guide with official context. Sign-in dependencies, appeals, and data portability.

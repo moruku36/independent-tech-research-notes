@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-02
+
+- [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.md) — Partnership announcement. Model access, restricted credits, joint delivery, and approval boundaries.
+- [Cloudflare’s assessment of lattice research and deployed post-quantum cryptography](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.md) — Vendor cryptographic assessment with NIST standards. Asymptotic results, practical parameters, and migration.
+
 ## Added 2026-12-01
 
 - [Banned From Google and continuity when one identity is unavailable](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.md) — Independent guide with official context. Sign-in dependencies, appeals, and data portability.

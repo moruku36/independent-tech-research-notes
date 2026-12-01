@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-02追加
+
+- [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.ja.md) — 提携発表。Bedrockでの提供、条件付きクレジット、共同導入、承認の範囲。
+- [格子暗号研究を受けたCloudflareの耐量子暗号評価](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.ja.md) — Cloudflareの技術見解とNIST標準。漸近的な結果、実用パラメータ、移行状況。
+
 ## 2026-12-01追加
 
 - [Banned From Googleで考えるアカウント停止時の継続性](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.ja.md) — 独立ガイドとGoogle公式情報。ログイン依存、異議申し立て、データ持ち出し。

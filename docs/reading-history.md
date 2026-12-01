@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-02
+
+- [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.md)
+- [Cloudflare’s assessment of lattice research and deployed post-quantum cryptography](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.md)
+
 ## 2026-12-01
 
 - [Banned From Google and continuity when one identity is unavailable](../surveys/security-governance/2026-bannedfromgoogle-account-continuity.md)
