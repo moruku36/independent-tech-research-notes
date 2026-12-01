@@ -8,6 +8,8 @@ Vendor reports, conference recaps and company articles appear alongside a work/l
 ## Added 2026-12-02
 
 - [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](2026-openai-aws-reinvent-bedrock-fde.md) — Partnership announcement. Model access, restricted credits, joint delivery, and approval boundaries.
+- [AWS re:Invent 2026 on taking a web app from idea to deployment](2026-aws-reinvent-idea-to-app-developers.md) — AWS launch roundup. Amplify, shared Kiro Crew, local emulation, and web deployment.
+- [Amazon Ergo on Bedrock and as an open-weight model](2026-amazon-ergo-model-release.md) — Amazon model release and AWS docs. Architecture, benchmark scope, serving modes, and licensing.
 
 ## Added 2026-12-01
 

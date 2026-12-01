@@ -14,6 +14,11 @@
 - [地球観測エージェント向けのNVIDIA GeoNeMo](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.ja.md) — NVIDIAとOvertureの発表。ツールの構成、地上・軌道上での用途、地図の出典。
 - [Google Antigravityによる研究データ整理と引用検証](../surveys/human-ai-collaboration/2026-deepmind-antigravity-scientific-literature-verification.ja.md) — DeepMindの発表。出典付き抽出、書誌の照合、引用先による主張の裏づけ。
 - [PaintressとExpedition-33で測る生成シーンの外観保持](../surveys/generative-modeling/2026-paintress-expedition-33-world-memory.ja.md) — arXiv v1。実行可能な形状、3Dガウシアンによる外観記憶、再訪時の評価。
+- [ChainVulで根本原因の注釈と脆弱性報告の採点を読む](../surveys/agent-safety/2026-chainvul-root-cause-assessment.ja.md) — arXiv v1。参照注釈、人手採点との一致率、検出性能の指標。
+- [エージェント間の議論で意見のばらつきが縮む条件](../surveys/agent-safety/2026-multi-agent-opinion-homogenization.ja.md) — arXiv v1。単独対照、立場の収束、プロンプトによる介入の限界。
+- [AWS re:Invent 2026で発表されたエージェントの基盤と統制](../surveys/llm-infrastructure/2026-aws-reinvent-agent-infrastructure.ja.md) — AWS公式の発表まとめ。モデル選択、実行時の権限、運用、タスク全体の性能。
+- [AWS re:Invent 2026の開発者向け発表とWebアプリの配備](../surveys/articles/2026-aws-reinvent-idea-to-app-developers.ja.md) — AWS公式の発表まとめ。Amplify、共有Kiro Crew、ローカルテスト、Web配備。
+- [Amazon Ergoのモデル仕様、Bedrockでの提供条件と評価](../surveys/articles/2026-amazon-ergo-model-release.ja.md) — Amazonのモデル発表とAWS文書。仕様、評価範囲、推論モード、ライセンス。
 
 ## 2026-12-01追加
 

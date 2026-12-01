@@ -8,6 +8,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 ## Added 2026-12-02
 
 - [NVIDIA GeoNeMo for Earth-observation agents](2026-nvidia-geonemo-earth-observation.md) — NVIDIA and Overture announcements. Toolkit components, ground and orbital scope, and map provenance.
+- [AWS re:Invent 2026 on infrastructure and controls for agents](2026-aws-reinvent-agent-infrastructure.md) — AWS launch roundup. Model routing, runtime policies, operations, and task-level performance.
 
 ## Added 2026-12-01
 

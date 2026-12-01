@@ -12,6 +12,11 @@
 - [地球観測エージェント向けのNVIDIA GeoNeMo](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.ja.md)
 - [Google Antigravityによる研究データ整理と引用検証](../surveys/human-ai-collaboration/2026-deepmind-antigravity-scientific-literature-verification.ja.md)
 - [PaintressとExpedition-33で測る生成シーンの外観保持](../surveys/generative-modeling/2026-paintress-expedition-33-world-memory.ja.md)
+- [ChainVulで根本原因の注釈と脆弱性報告の採点を読む](../surveys/agent-safety/2026-chainvul-root-cause-assessment.ja.md)
+- [エージェント間の議論で意見のばらつきが縮む条件](../surveys/agent-safety/2026-multi-agent-opinion-homogenization.ja.md)
+- [AWS re:Invent 2026で発表されたエージェントの基盤と統制](../surveys/llm-infrastructure/2026-aws-reinvent-agent-infrastructure.ja.md)
+- [AWS re:Invent 2026の開発者向け発表とWebアプリの配備](../surveys/articles/2026-aws-reinvent-idea-to-app-developers.ja.md)
+- [Amazon Ergoのモデル仕様、Bedrockでの提供条件と評価](../surveys/articles/2026-amazon-ergo-model-release.ja.md)
 
 ## 2026-12-01
 
