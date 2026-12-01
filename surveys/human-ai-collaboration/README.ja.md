@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-02追加
+
+- [Google Antigravityによる研究データ整理と引用検証](2026-deepmind-antigravity-scientific-literature-verification.ja.md) — DeepMindの発表。出典付き抽出、書誌の照合、引用先による主張の裏づけ。
+
 ## 2026-12-01追加
 
 - [Joshua WolkとClaudeによる準惑星候補の探索](2026-wolk-claude-rubin-dwarf-planet-candidate.ja.md) — 当事者の事例報告。過去画像の再検出、軌道の整合性、候補としての位置づけ。
