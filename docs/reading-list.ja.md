@@ -12,6 +12,8 @@
 - [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.ja.md) — 提携発表。Bedrockでの提供、条件付きクレジット、共同導入、承認の範囲。
 - [格子暗号研究を受けたCloudflareの耐量子暗号評価](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.ja.md) — Cloudflareの技術見解とNIST標準。漸近的な結果、実用パラメータ、移行状況。
 - [地球観測エージェント向けのNVIDIA GeoNeMo](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.ja.md) — NVIDIAとOvertureの発表。ツールの構成、地上・軌道上での用途、地図の出典。
+- [Google Antigravityによる研究データ整理と引用検証](../surveys/human-ai-collaboration/2026-deepmind-antigravity-scientific-literature-verification.ja.md) — DeepMindの発表。出典付き抽出、書誌の照合、引用先による主張の裏づけ。
+- [PaintressとExpedition-33で測る生成シーンの外観保持](../surveys/generative-modeling/2026-paintress-expedition-33-world-memory.ja.md) — arXiv v1。実行可能な形状、3Dガウシアンによる外観記憶、再訪時の評価。
 
 ## 2026-12-01追加
 
