@@ -9,6 +9,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 - [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.md)
 - [Cloudflare’s assessment of lattice research and deployed post-quantum cryptography](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.md)
+- [NVIDIA GeoNeMo for Earth-observation agents](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.md)
 
 ## 2026-12-01
 

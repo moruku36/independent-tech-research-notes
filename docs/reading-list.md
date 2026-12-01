@@ -11,6 +11,7 @@
 
 - [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.md) — Partnership announcement. Model access, restricted credits, joint delivery, and approval boundaries.
 - [Cloudflare’s assessment of lattice research and deployed post-quantum cryptography](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.md) — Vendor cryptographic assessment with NIST standards. Asymptotic results, practical parameters, and migration.
+- [NVIDIA GeoNeMo for Earth-observation agents](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.md) — NVIDIA and Overture announcements. Toolkit components, ground and orbital scope, and map provenance.
 
 ## Added 2026-12-01
 

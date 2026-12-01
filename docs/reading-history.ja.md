@@ -9,6 +9,7 @@
 
 - [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.ja.md)
 - [格子暗号研究を受けたCloudflareの耐量子暗号評価](../surveys/security-governance/2026-cloudflare-pqc-lattice-research-practical-security.ja.md)
+- [地球観測エージェント向けのNVIDIA GeoNeMo](../surveys/llm-infrastructure/2026-nvidia-geonemo-earth-observation.ja.md)
 
 ## 2026-12-01
 
