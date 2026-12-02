@@ -14,6 +14,7 @@
 - [Claude deployment options on AWS and AWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.md) — Anthropic and Amazon announcements. Service operators, on-premises inference, and safeguards coverage.
 - [An observational study of Claude use and wellbeing](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.md) — Anthropic observational study. Intentional use, six-month follow-up, self-reporting, and selection.
 - [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md) — arXiv v1. Eleven evaluation settings, list-price costs, and model-by-harness effects.
+- [AWS re:Invent 2026 on data foundations for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.md) — AWS launch roundup. Aurora and S3 Tables, Athena powered by DuckDB, and AWS Context availability.
 
 ## Added 2026-12-02
 
