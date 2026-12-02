@@ -5,6 +5,12 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-03
+
+- [ChatGPT dots expand to Plus and add controls for ongoing tasks](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.md)
+- [Claude Managed Agents for Amazon Bedrock and its preview boundaries](../surveys/llm-infrastructure/2026-anthropic-claude-managed-agents-bedrock-preview.md)
+- [Claude deployment options on AWS and AWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.md)
+
 ## 2026-12-02
 
 - [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.md)

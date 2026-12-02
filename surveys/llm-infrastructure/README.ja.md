@@ -5,6 +5,11 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-03追加
+
+- [Claude Managed Agents for Amazon Bedrockの実行境界とプレビュー制約](2026-anthropic-claude-managed-agents-bedrock-preview.ja.md) — Anthropic・AWSの公式資料。データの所在、実行環境、IAM、保持期間。
+- [AWS上でのClaudeの提供形態とAWS AI Factories](2026-anthropic-claude-aws-deployment-options.ja.md) — AnthropicとAmazonの発表。処理主体、オンプレミス推論、監視機能の適用範囲。
+
 ## 2026-12-02追加
 
 - [地球観測エージェント向けのNVIDIA GeoNeMo](2026-nvidia-geonemo-earth-observation.ja.md) — NVIDIAとOvertureの発表。ツールの構成、地上・軌道上での用途、地図の出典。

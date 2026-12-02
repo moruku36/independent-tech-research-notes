@@ -7,6 +7,12 @@
 
 
 
+## 2026-12-03追加
+
+- [ChatGPTのdotsの提供拡大と継続タスクの管理](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.ja.md) — OpenAI公式発表。利用プラン、連携データ、承認とプライバシー設定。
+- [Claude Managed Agents for Amazon Bedrockの実行境界とプレビュー制約](../surveys/llm-infrastructure/2026-anthropic-claude-managed-agents-bedrock-preview.ja.md) — Anthropic・AWSの公式資料。データの所在、実行環境、IAM、保持期間。
+- [AWS上でのClaudeの提供形態とAWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.ja.md) — AnthropicとAmazonの発表。処理主体、オンプレミス推論、監視機能の適用範囲。
+
 ## 2026-12-02追加
 
 - [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.ja.md) — 提携発表。Bedrockでの提供、条件付きクレジット、共同導入、承認の範囲。
