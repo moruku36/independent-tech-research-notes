@@ -10,6 +10,8 @@
 - [ChatGPTのdotsの提供拡大と継続タスクの管理](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.ja.md)
 - [Claude Managed Agents for Amazon Bedrockの実行境界とプレビュー制約](../surveys/llm-infrastructure/2026-anthropic-claude-managed-agents-bedrock-preview.ja.md)
 - [AWS上でのClaudeの提供形態とAWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.ja.md)
+- [Claudeの使い方とウェルビーイングに関する観察研究](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.ja.md)
+- [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md)
 
 ## 2026-12-02
 

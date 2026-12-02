@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-03追加
+
+- [Claudeの使い方とウェルビーイングに関する観察研究](2026-anthropic-claude-use-and-wellbeing.ja.md) — Anthropicの観察研究。利用の意図性、6か月の追跡、自己申告と選択の偏り。
+
 ## 2026-12-02追加
 
 - [Google Antigravityによる研究データ整理と引用検証](2026-deepmind-antigravity-scientific-literature-verification.ja.md) — DeepMindの発表。出典付き抽出、書誌の照合、引用先による主張の裏づけ。
