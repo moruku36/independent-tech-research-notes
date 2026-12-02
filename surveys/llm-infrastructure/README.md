@@ -10,6 +10,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 - [Claude Managed Agents for Amazon Bedrock and its preview boundaries](2026-anthropic-claude-managed-agents-bedrock-preview.md) — Anthropic and AWS documentation. Data location, runtime, IAM, and retention.
 - [Claude deployment options on AWS and AWS AI Factories](2026-anthropic-claude-aws-deployment-options.md) — Anthropic and Amazon announcements. Service operators, on-premises inference, and safeguards coverage.
 - [AWS re:Invent 2026 on data foundations for agents](2026-aws-reinvent-agent-data-foundation.md) — AWS launch roundup. Aurora and S3 Tables, Athena powered by DuckDB, and AWS Context availability.
+- [UltraSim for GPU-based packet-level AI cluster simulation](2026-ultrasim-gpu-packet-level-cluster-simulation.md) — arXiv v1. Training and inference traces, simulation runtime, and comparisons with simulators and deployments.
 
 ## Added 2026-12-02
 

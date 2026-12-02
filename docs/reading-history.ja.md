@@ -13,6 +13,7 @@
 - [Claudeの使い方とウェルビーイングに関する観察研究](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.ja.md)
 - [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md)
 - [AWS re:Invent 2026のエージェント向けデータ基盤](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.ja.md)
+- [UltraSimによるAIクラスタのGPU上のパケット単位シミュレーション](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.ja.md)
 
 ## 2026-12-02
 
