@@ -14,6 +14,7 @@
 - [AWS上でのClaudeの提供形態とAWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.ja.md) — AnthropicとAmazonの発表。処理主体、オンプレミス推論、監視機能の適用範囲。
 - [Claudeの使い方とウェルビーイングに関する観察研究](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.ja.md) — Anthropicの観察研究。利用の意図性、6か月の追跡、自己申告と選択の偏り。
 - [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md) — arXiv v1。11の評価設定、定価換算の費用、モデル能力で変わる結果。
+- [AWS re:Invent 2026のエージェント向けデータ基盤](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.ja.md) — AWS公式の発表まとめ。AuroraとS3 Tables、DuckDB版Athena、AWS Contextの提供条件。
 
 ## 2026-12-02追加
 

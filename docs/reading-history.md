@@ -12,6 +12,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [Claude deployment options on AWS and AWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.md)
 - [An observational study of Claude use and wellbeing](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.md)
 - [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md)
+- [AWS re:Invent 2026 on data foundations for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.md)
 
 ## 2026-12-02
 
