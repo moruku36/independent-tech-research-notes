@@ -12,6 +12,8 @@
 - [ChatGPT dots expand to Plus and add controls for ongoing tasks](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.md) — OpenAI announcement. Plan availability, connected data, approvals, and privacy settings.
 - [Claude Managed Agents for Amazon Bedrock and its preview boundaries](../surveys/llm-infrastructure/2026-anthropic-claude-managed-agents-bedrock-preview.md) — Anthropic and AWS documentation. Data location, runtime, IAM, and retention.
 - [Claude deployment options on AWS and AWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.md) — Anthropic and Amazon announcements. Service operators, on-premises inference, and safeguards coverage.
+- [An observational study of Claude use and wellbeing](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.md) — Anthropic observational study. Intentional use, six-month follow-up, self-reporting, and selection.
+- [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md) — arXiv v1. Eleven evaluation settings, list-price costs, and model-by-harness effects.
 
 ## Added 2026-12-02
 

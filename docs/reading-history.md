@@ -10,6 +10,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [ChatGPT dots expand to Plus and add controls for ongoing tasks](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.md)
 - [Claude Managed Agents for Amazon Bedrock and its preview boundaries](../surveys/llm-infrastructure/2026-anthropic-claude-managed-agents-bedrock-preview.md)
 - [Claude deployment options on AWS and AWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.md)
+- [An observational study of Claude use and wellbeing](../surveys/human-ai-collaboration/2026-anthropic-claude-use-and-wellbeing.md)
+- [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md)
 
 ## 2026-12-02
 

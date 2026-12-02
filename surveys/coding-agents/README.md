@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-03
+
+- [Freehand and model capability in agent harness comparisons](2026-freehand-agent-harness-model-capability.md) — arXiv v1. Eleven evaluation settings, list-price costs, and model-by-harness effects.
+
 ## Added 2026-12-01
 
 - [Agent swarms and coordination through a shared board](2026-philipp-schmid-agent-swarms.md) — Practitioner explainer and product docs. Peer coordination, workspace defaults, and benchmark limits.

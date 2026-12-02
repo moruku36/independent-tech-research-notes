@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-03
+
+- [An observational study of Claude use and wellbeing](2026-anthropic-claude-use-and-wellbeing.md) — Anthropic observational study. Intentional use, six-month follow-up, self-reporting, and selection.
+
 ## Added 2026-12-02
 
 - [Google Antigravity for scientific data curation and citation verification](2026-deepmind-antigravity-scientific-literature-verification.md) — DeepMind release report. Source-linked extraction, reference checks, and claim verification.
