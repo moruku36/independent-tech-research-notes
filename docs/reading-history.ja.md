@@ -5,6 +5,12 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-03
+
+- [ChatGPTのdotsの提供拡大と継続タスクの管理](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.ja.md)
+- [Claude Managed Agents for Amazon Bedrockの実行境界とプレビュー制約](../surveys/llm-infrastructure/2026-anthropic-claude-managed-agents-bedrock-preview.ja.md)
+- [AWS上でのClaudeの提供形態とAWS AI Factories](../surveys/llm-infrastructure/2026-anthropic-claude-aws-deployment-options.ja.md)
+
 ## 2026-12-02
 
 - [re:Invent 2026で発表されたOpenAIとAWSの連携拡大](../surveys/articles/2026-openai-aws-reinvent-bedrock-fde.ja.md)

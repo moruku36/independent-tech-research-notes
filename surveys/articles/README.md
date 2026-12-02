@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-03
+
+- [ChatGPT dots expand to Plus and add controls for ongoing tasks](2026-openai-chatgpt-dots-plus-expansion.md) — OpenAI announcement. Plan availability, connected data, approvals, and privacy settings.
+
 ## Added 2026-12-02
 
 - [OpenAI and AWS at re:Invent 2026 on Bedrock, credits, and engineering support](2026-openai-aws-reinvent-bedrock-fde.md) — Partnership announcement. Model access, restricted credits, joint delivery, and approval boundaries.
