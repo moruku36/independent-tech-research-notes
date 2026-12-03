@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-04
+
+- [MiniMax M4 API availability, planned weights, and inference hardware](2026-minimax-m4-api-and-weights-release.md) — Reporting and official MiniMax sources. API access, planned weights, and non-NVIDIA inference.
+
 ## Added 2026-12-03
 
 - [ChatGPT dots expand to Plus and add controls for ongoing tasks](2026-openai-chatgpt-dots-plus-expansion.md) — OpenAI announcement. Plan availability, connected data, approvals, and privacy settings.

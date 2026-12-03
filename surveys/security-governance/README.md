@@ -4,6 +4,11 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-04
+
+- [NSA’s post-quantum migration advisory for National Security Systems](2026-nsa-nss-cnsa2-immediate-pqc-transition.md) — NSA release and CNSA 2.0 FAQ. NSS procurement, equipment changes, and deadlines.
+- [Cloudflare’s Project Quantum Leap roadmap for 2027](2026-cloudflare-project-quantum-leap-2027-roadmap.md) — Cloudflare announcement. Key establishment and authentication, MTC, TLS, SSH, JWT, and connection segments.
+
 ## Added 2026-12-03
 
 - [The eight-company joint statement on post-quantum migration](2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.

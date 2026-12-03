@@ -11,6 +11,11 @@
 
 - [Sakana AI’s search for workload-specific least-squares solvers](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.md) — Sakana AI write-up and arXiv v1. Residual constraints, noise-aware timing, and held-out comparisons.
 - [Holtz’s reduction to the Riemann Hypothesis and the remaining estimate](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.md) — arXiv v1. The fourth-power criterion, finite-place estimate (A), and the earlier Lean proof.
+- [NSA’s post-quantum migration advisory for National Security Systems](../surveys/security-governance/2026-nsa-nss-cnsa2-immediate-pqc-transition.md) — NSA release and CNSA 2.0 FAQ. NSS procurement, equipment changes, and deadlines.
+- [MiniMax M4 API availability, planned weights, and inference hardware](../surveys/articles/2026-minimax-m4-api-and-weights-release.md) — Reporting and official MiniMax sources. API access, planned weights, and non-NVIDIA inference.
+- [NVIDIA and SpaceX’s Kyber Galaxy orbital computing design](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.md) — Reporting and NVIDIA sources. Satellite hardware, radiative cooling, and the 2027 launch plan.
+- [IDC’s four-company interviews on Claude Code’s business value](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.md) — Anthropic-sponsored IDC study summary. Reported time savings, staff-time valuation, and measurement design.
+- [Cloudflare’s Project Quantum Leap roadmap for 2027](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.md) — Cloudflare announcement. Key establishment and authentication, MTC, TLS, SSH, JWT, and connection segments.
 
 ## Added 2026-12-03
 

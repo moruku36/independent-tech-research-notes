@@ -4,6 +4,11 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-04追加
+
+- [NSAが国家安全保障システムに求める耐量子暗号への移行](2026-nsa-nss-cnsa2-immediate-pqc-transition.ja.md) — NSA告知とCNSA 2.0 FAQ。国家安全保障システムの調達、機器更新、期限。
+- [CloudflareのProject Quantum Leapと2027年の移行計画](2026-cloudflare-project-quantum-leap-2027-roadmap.ja.md) — Cloudflare公式発表。鍵確立と認証、MTC・TLS・SSH・JWTの予定、接続区間。
+
 ## 2026-12-03追加
 
 - [8社の共同声明と耐量子暗号への移行](2026-industry-joint-statement-pqc-migration.ja.md) — 共同声明と公的機関の一次資料。NIST標準への移行、脅威評価、実装計画。
