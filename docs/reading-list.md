@@ -16,6 +16,7 @@
 - [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md) — arXiv v1. Eleven evaluation settings, list-price costs, and model-by-harness effects.
 - [AWS re:Invent 2026 on data foundations for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.md) — AWS launch roundup. Aurora and S3 Tables, Athena powered by DuckDB, and AWS Context availability.
 - [UltraSim for GPU-based packet-level AI cluster simulation](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.md) — arXiv v1. Training and inference traces, simulation runtime, and comparisons with simulators and deployments.
+- [The eight-company joint statement on post-quantum migration](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.
 
 ## Added 2026-12-02
 

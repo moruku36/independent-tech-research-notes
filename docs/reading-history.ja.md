@@ -14,6 +14,7 @@
 - [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md)
 - [AWS re:Invent 2026のエージェント向けデータ基盤](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.ja.md)
 - [UltraSimによるAIクラスタのGPU上のパケット単位シミュレーション](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.ja.md)
+- [8社の共同声明と耐量子暗号への移行](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.ja.md)
 
 ## 2026-12-02
 

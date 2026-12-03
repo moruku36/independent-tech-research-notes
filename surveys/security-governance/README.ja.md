@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-03追加
+
+- [8社の共同声明と耐量子暗号への移行](2026-industry-joint-statement-pqc-migration.ja.md) — 共同声明と公的機関の一次資料。NIST標準への移行、脅威評価、実装計画。
+
 ## 2026-12-02追加
 
 - [格子暗号研究を受けたCloudflareの耐量子暗号評価](2026-cloudflare-pqc-lattice-research-practical-security.ja.md) — Cloudflareの技術見解とNIST標準。漸近的な結果、実用パラメータ、移行状況。
