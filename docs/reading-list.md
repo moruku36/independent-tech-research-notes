@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-04
+
+- [Sakana AI’s search for workload-specific least-squares solvers](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.md) — Sakana AI write-up and arXiv v1. Residual constraints, noise-aware timing, and held-out comparisons.
+
 ## Added 2026-12-03
 
 - [ChatGPT dots expand to Plus and add controls for ongoing tasks](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.md) — OpenAI announcement. Plan availability, connected data, approvals, and privacy settings.

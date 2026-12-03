@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-04追加
+
+- [Sakana AIによるワークロード別の最小二乗ソルバー探索](2026-sakana-practical-least-squares-discovery.ja.md) — Sakana AIの解説とarXiv v1。残差条件、計測ノイズを抑えた評価、未使用データでの比較。
+
 ## 2026-12-03追加
 
 - [Freehandで比較するエージェントハーネスとモデル能力](2026-freehand-agent-harness-model-capability.ja.md) — arXiv v1。11の評価設定、定価換算の費用、モデル能力で変わる結果。
