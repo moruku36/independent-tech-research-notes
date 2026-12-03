@@ -16,6 +16,7 @@
 - [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md) — arXiv v1。11の評価設定、定価換算の費用、モデル能力で変わる結果。
 - [AWS re:Invent 2026のエージェント向けデータ基盤](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.ja.md) — AWS公式の発表まとめ。AuroraとS3 Tables、DuckDB版Athena、AWS Contextの提供条件。
 - [UltraSimによるAIクラスタのGPU上のパケット単位シミュレーション](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.ja.md) — arXiv v1。学習・推論の通信トレース、実行時間、シミュレータ間と実機の比較。
+- [8社の共同声明と耐量子暗号への移行](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.ja.md) — 共同声明と公的機関の一次資料。NIST標準への移行、脅威評価、実装計画。
 
 ## 2026-12-02追加
 

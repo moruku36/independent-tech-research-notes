@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-03
+
+- [The eight-company joint statement on post-quantum migration](2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.
+
 ## Added 2026-12-02
 
 - [Cloudflare’s assessment of lattice research and deployed post-quantum cryptography](2026-cloudflare-pqc-lattice-research-practical-security.md) — Vendor cryptographic assessment with NIST standards. Asymptotic results, practical parameters, and migration.

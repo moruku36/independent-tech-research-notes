@@ -14,6 +14,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md)
 - [AWS re:Invent 2026 on data foundations for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.md)
 - [UltraSim for GPU-based packet-level AI cluster simulation](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.md)
+- [The eight-company joint statement on post-quantum migration](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.md)
 
 ## 2026-12-02
 
