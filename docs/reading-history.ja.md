@@ -9,6 +9,11 @@
 
 - [Sakana AIによるワークロード別の最小二乗ソルバー探索](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.ja.md)
 - [Holtzのリーマン予想への帰着と未証明の算術評価](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.ja.md)
+- [NSAが国家安全保障システムに求める耐量子暗号への移行](../surveys/security-governance/2026-nsa-nss-cnsa2-immediate-pqc-transition.ja.md)
+- [MiniMax M4のAPI提供、重みの公開予定と推論基盤](../surveys/articles/2026-minimax-m4-api-and-weights-release.ja.md)
+- [NVIDIAとSpaceXの軌道上計算基盤Kyber Galaxy](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.ja.md)
+- [Claude Codeの導入効果を聞いたIDCの4社調査](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.ja.md)
+- [CloudflareのProject Quantum Leapと2027年の移行計画](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.ja.md)
 
 ## 2026-12-03
 

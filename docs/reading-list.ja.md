@@ -11,6 +11,11 @@
 
 - [Sakana AIによるワークロード別の最小二乗ソルバー探索](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.ja.md) — Sakana AIの解説とarXiv v1。残差条件、計測ノイズを抑えた評価、未使用データでの比較。
 - [Holtzのリーマン予想への帰着と未証明の算術評価](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.ja.md) — arXiv v1。四乗点での十分条件、有限素点の評価式 (A)、先行Lean証明との関係。
+- [NSAが国家安全保障システムに求める耐量子暗号への移行](../surveys/security-governance/2026-nsa-nss-cnsa2-immediate-pqc-transition.ja.md) — NSA告知とCNSA 2.0 FAQ。国家安全保障システムの調達、機器更新、期限。
+- [MiniMax M4のAPI提供、重みの公開予定と推論基盤](../surveys/articles/2026-minimax-m4-api-and-weights-release.ja.md) — 報道とMiniMax公式資料。API、重みの公開予定、非NVIDIA基盤での推論。
+- [NVIDIAとSpaceXの軌道上計算基盤Kyber Galaxy](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.ja.md) — 報道とNVIDIA公式資料。衛星向け構成、放熱、2027年の打ち上げ計画。
+- [Claude Codeの導入効果を聞いたIDCの4社調査](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.ja.md) — Anthropicが支援したIDC調査の紹介。自己申告の時間短縮、人件費換算、測定設計。
+- [CloudflareのProject Quantum Leapと2027年の移行計画](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.ja.md) — Cloudflare公式発表。鍵確立と認証、MTC・TLS・SSH・JWTの予定、接続区間。
 
 ## 2026-12-03追加
 

@@ -5,6 +5,10 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-12-04追加
+
+- [MiniMax M4のAPI提供、重みの公開予定と推論基盤](2026-minimax-m4-api-and-weights-release.ja.md) — 報道とMiniMax公式資料。API、重みの公開予定、非NVIDIA基盤での推論。
+
 ## 2026-12-03追加
 
 - [ChatGPTのdotsの提供拡大と継続タスクの管理](2026-openai-chatgpt-dots-plus-expansion.ja.md) — OpenAI公式発表。利用プラン、連携データ、承認とプライバシー設定。

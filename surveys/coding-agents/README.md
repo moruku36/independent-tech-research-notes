@@ -9,6 +9,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 - [Sakana AI’s search for workload-specific least-squares solvers](2026-sakana-practical-least-squares-discovery.md) — Sakana AI write-up and arXiv v1. Residual constraints, noise-aware timing, and held-out comparisons.
 - [Holtz’s reduction to the Riemann Hypothesis and the remaining estimate](2026-holtz-riemann-hypothesis-conditional-reduction.md) — arXiv v1. The fourth-power criterion, finite-place estimate (A), and the earlier Lean proof.
+- [IDC’s four-company interviews on Claude Code’s business value](2026-claude-code-idc-business-value-interviews.md) — Anthropic-sponsored IDC study summary. Reported time savings, staff-time valuation, and measurement design.
 
 ## Added 2026-12-03
 

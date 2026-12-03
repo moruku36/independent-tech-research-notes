@@ -9,6 +9,11 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 - [Sakana AI’s search for workload-specific least-squares solvers](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.md)
 - [Holtz’s reduction to the Riemann Hypothesis and the remaining estimate](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.md)
+- [NSA’s post-quantum migration advisory for National Security Systems](../surveys/security-governance/2026-nsa-nss-cnsa2-immediate-pqc-transition.md)
+- [MiniMax M4 API availability, planned weights, and inference hardware](../surveys/articles/2026-minimax-m4-api-and-weights-release.md)
+- [NVIDIA and SpaceX’s Kyber Galaxy orbital computing design](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.md)
+- [IDC’s four-company interviews on Claude Code’s business value](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.md)
+- [Cloudflare’s Project Quantum Leap roadmap for 2027](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.md)
 
 ## 2026-12-03
 

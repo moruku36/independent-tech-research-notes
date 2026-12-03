@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-04追加
+
+- [NVIDIAとSpaceXの軌道上計算基盤Kyber Galaxy](2026-nvidia-spacex-kyber-galaxy-orbital-computing.ja.md) — 報道とNVIDIA公式資料。衛星向け構成、放熱、2027年の打ち上げ計画。
+
 ## 2026-12-03追加
 
 - [Claude Managed Agents for Amazon Bedrockの実行境界とプレビュー制約](2026-anthropic-claude-managed-agents-bedrock-preview.ja.md) — Anthropic・AWSの公式資料。データの所在、実行環境、IAM、保持期間。

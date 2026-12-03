@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-04
+
+- [NVIDIA and SpaceX’s Kyber Galaxy orbital computing design](2026-nvidia-spacex-kyber-galaxy-orbital-computing.md) — Reporting and NVIDIA sources. Satellite hardware, radiative cooling, and the 2027 launch plan.
+
 ## Added 2026-12-03
 
 - [Claude Managed Agents for Amazon Bedrock and its preview boundaries](2026-anthropic-claude-managed-agents-bedrock-preview.md) — Anthropic and AWS documentation. Data location, runtime, IAM, and retention.
