@@ -8,6 +8,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 ## 2026-12-04
 
 - [Sakana AI’s search for workload-specific least-squares solvers](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.md)
+- [Holtz’s reduction to the Riemann Hypothesis and the remaining estimate](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.md)
 
 ## 2026-12-03
 

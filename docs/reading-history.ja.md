@@ -8,6 +8,7 @@
 ## 2026-12-04
 
 - [Sakana AIによるワークロード別の最小二乗ソルバー探索](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.ja.md)
+- [Holtzのリーマン予想への帰着と未証明の算術評価](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.ja.md)
 
 ## 2026-12-03
 
