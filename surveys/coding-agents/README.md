@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-04
+
+- [Sakana AI’s search for workload-specific least-squares solvers](2026-sakana-practical-least-squares-discovery.md) — Sakana AI write-up and arXiv v1. Residual constraints, noise-aware timing, and held-out comparisons.
+
 ## Added 2026-12-03
 
 - [Freehand and model capability in agent harness comparisons](2026-freehand-agent-harness-model-capability.md) — arXiv v1. Eleven evaluation settings, list-price costs, and model-by-harness effects.

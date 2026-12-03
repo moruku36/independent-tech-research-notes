@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-04追加
+
+- [Sakana AIによるワークロード別の最小二乗ソルバー探索](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.ja.md) — Sakana AIの解説とarXiv v1。残差条件、計測ノイズを抑えた評価、未使用データでの比較。
+
 ## 2026-12-03追加
 
 - [ChatGPTのdotsの提供拡大と継続タスクの管理](../surveys/articles/2026-openai-chatgpt-dots-plus-expansion.ja.md) — OpenAI公式発表。利用プラン、連携データ、承認とプライバシー設定。
