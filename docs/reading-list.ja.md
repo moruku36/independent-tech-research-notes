@@ -10,6 +10,7 @@
 ## 2026-12-04追加
 
 - [Sakana AIによるワークロード別の最小二乗ソルバー探索](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.ja.md) — Sakana AIの解説とarXiv v1。残差条件、計測ノイズを抑えた評価、未使用データでの比較。
+- [Holtzのリーマン予想への帰着と未証明の算術評価](../surveys/coding-agents/2026-holtz-riemann-hypothesis-conditional-reduction.ja.md) — arXiv v1。四乗点での十分条件、有限素点の評価式 (A)、先行Lean証明との関係。
 
 ## 2026-12-03追加
 
