@@ -5,6 +5,10 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-12-05追加
+
+- [Progress Index v1で測る公開重みモデルの到達時期の差](2026-raschka-open-weight-progress-index-lag.ja.md) — Sebastian Raschkaの分析。公開時と観測時の日数差、Progress Index v1の尺度。
+
 ## 2026-12-04追加
 
 - [MiniMax M4のAPI提供、重みの公開予定と推論基盤](2026-minimax-m4-api-and-weights-release.ja.md) — 報道とMiniMax公式資料。API、重みの公開予定、非NVIDIA基盤での推論。

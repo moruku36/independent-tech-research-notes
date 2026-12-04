@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-05
+
+- [The voluntary White House accord and frontier AI audit milestones](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.md) — Reporting and primary sources. Internal teams, external auditors, technical controls, and board review.
+- [Measuring open-weight model release lags with Progress Index v1](../surveys/articles/2026-raschka-open-weight-progress-index-lag.md) — Sebastian Raschka’s analysis. Release-day and snapshot lags on the Progress Index v1 scale.
+
 ## Added 2026-12-04
 
 - [Sakana AI’s search for workload-specific least-squares solvers](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.md) — Sakana AI write-up and arXiv v1. Residual constraints, noise-aware timing, and held-out comparisons.

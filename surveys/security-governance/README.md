@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-05
+
+- [The voluntary White House accord and frontier AI audit milestones](2026-white-house-si-accord-audit-milestones.md) — Reporting and primary sources. Internal teams, external auditors, technical controls, and board review.
+
 ## Added 2026-12-04
 
 - [NSA’s post-quantum migration advisory for National Security Systems](2026-nsa-nss-cnsa2-immediate-pqc-transition.md) — NSA release and CNSA 2.0 FAQ. NSS procurement, equipment changes, and deadlines.
