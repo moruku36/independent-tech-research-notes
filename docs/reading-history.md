@@ -9,6 +9,9 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 - [The voluntary White House accord and frontier AI audit milestones](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.md)
 - [Measuring open-weight model release lags with Progress Index v1](../surveys/articles/2026-raschka-open-weight-progress-index-lag.md)
+- [GKE self-service scaling to 5,000 nodes](../surveys/llm-infrastructure/2026-gke-self-service-5000-node-scaling.md)
+- [The AWS IAM preview for agent and workload identity](../surveys/security-governance/2026-aws-iam-agent-workload-identity-preview.md)
+- [OpenAI’s three sources of evidence for measuring alignment](../surveys/agent-safety/2026-openai-alignment-measurement-evidence.md)
 
 ## 2026-12-04
 

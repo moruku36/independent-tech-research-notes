@@ -11,6 +11,9 @@
 
 - [The voluntary White House accord and frontier AI audit milestones](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.md) — Reporting and primary sources. Internal teams, external auditors, technical controls, and board review.
 - [Measuring open-weight model release lags with Progress Index v1](../surveys/articles/2026-raschka-open-weight-progress-index-lag.md) — Sebastian Raschka’s analysis. Release-day and snapshot lags on the Progress Index v1 scale.
+- [GKE self-service scaling to 5,000 nodes](../surveys/llm-infrastructure/2026-gke-self-service-5000-node-scaling.md) — Google Cloud announcement and docs. Cluster requirements, control-plane sizing, and node readiness.
+- [The AWS IAM preview for agent and workload identity](../surveys/security-governance/2026-aws-iam-agent-workload-identity-preview.md) — AWS documentation. IAM roles, caller identity, short-lived credentials, and auditability.
+- [OpenAI’s three sources of evidence for measuring alignment](../surveys/agent-safety/2026-openai-alignment-measurement-evidence.md) — OpenAI research article. Static evaluations, training and deployment observations, and adversarial auditing.
 
 ## Added 2026-12-04
 

@@ -11,6 +11,9 @@
 
 - [米ホワイトハウスの自主協定とフロンティアAI監査の実施目標](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.ja.md) — 報道と一次資料。社内チーム、外部監査人、技術統制、取締役会レビューの目標日。
 - [Progress Index v1で測る公開重みモデルの到達時期の差](../surveys/articles/2026-raschka-open-weight-progress-index-lag.ja.md) — Sebastian Raschkaの分析。公開時と観測時の日数差、Progress Index v1の尺度。
+- [GKEの5,000ノードまでのセルフサービス拡張](../surveys/llm-infrastructure/2026-gke-self-service-5000-node-scaling.ja.md) — Google Cloudの発表と公式文書。構成要件、制御プレーン、ノードがReadyになるまでの時間。
+- [AWS IAMのエージェント・ワークロードIDプレビュー](../surveys/security-governance/2026-aws-iam-agent-workload-identity-preview.ja.md) — AWS公式資料。ロールと操作主体、短期資格情報、条件付き認可と監査。
+- [OpenAIのアラインメント測定と3種類の証拠](../surveys/agent-safety/2026-openai-alignment-measurement-evidence.ja.md) — OpenAIの研究解説。固定評価、訓練・実環境の観測、敵対的監査と一般化の限界。
 
 ## 2026-12-04追加
 
