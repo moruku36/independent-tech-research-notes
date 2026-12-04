@@ -16,6 +16,7 @@
 - [NVIDIA and SpaceX’s Kyber Galaxy orbital computing design](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.md) — Reporting and NVIDIA sources. Satellite hardware, radiative cooling, and the 2027 launch plan.
 - [IDC’s four-company interviews on Claude Code’s business value](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.md) — Anthropic-sponsored IDC study summary. Reported time savings, staff-time valuation, and measurement design.
 - [Cloudflare’s Project Quantum Leap roadmap for 2027](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.md) — Cloudflare announcement. Key establishment and authentication, MTC, TLS, SSH, JWT, and connection segments.
+- [Computer science achievement and writing in vibe coding tasks](../surveys/coding-agents/2026-cs-writing-vibe-coding-proficiency.md) — CHI 2026 and arXiv v1. A cross-sectional study of 100 students, bivariate and adjusted results.
 
 ## Added 2026-12-03
 

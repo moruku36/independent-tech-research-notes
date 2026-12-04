@@ -14,6 +14,7 @@
 - [NVIDIAとSpaceXの軌道上計算基盤Kyber Galaxy](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.ja.md)
 - [Claude Codeの導入効果を聞いたIDCの4社調査](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.ja.md)
 - [CloudflareのProject Quantum Leapと2027年の移行計画](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.ja.md)
+- [バイブコーディングの課題成績とCSの達成度・文章力](../surveys/coding-agents/2026-cs-writing-vibe-coding-proficiency.ja.md)
 
 ## 2026-12-03
 

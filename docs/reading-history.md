@@ -14,6 +14,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 - [NVIDIA and SpaceX’s Kyber Galaxy orbital computing design](../surveys/llm-infrastructure/2026-nvidia-spacex-kyber-galaxy-orbital-computing.md)
 - [IDC’s four-company interviews on Claude Code’s business value](../surveys/coding-agents/2026-claude-code-idc-business-value-interviews.md)
 - [Cloudflare’s Project Quantum Leap roadmap for 2027](../surveys/security-governance/2026-cloudflare-project-quantum-leap-2027-roadmap.md)
+- [Computer science achievement and writing in vibe coding tasks](../surveys/coding-agents/2026-cs-writing-vibe-coding-proficiency.md)
 
 ## 2026-12-03
 
