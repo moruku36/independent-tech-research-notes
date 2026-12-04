@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-05
+
+- [米ホワイトハウスの自主協定とフロンティアAI監査の実施目標](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.ja.md)
+- [Progress Index v1で測る公開重みモデルの到達時期の差](../surveys/articles/2026-raschka-open-weight-progress-index-lag.ja.md)
+
 ## 2026-12-04
 
 - [Sakana AIによるワークロード別の最小二乗ソルバー探索](../surveys/coding-agents/2026-sakana-practical-least-squares-discovery.ja.md)

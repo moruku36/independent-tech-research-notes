@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-05
+
+- [Measuring open-weight model release lags with Progress Index v1](2026-raschka-open-weight-progress-index-lag.md) — Sebastian Raschka’s analysis. Release-day and snapshot lags on the Progress Index v1 scale.
+
 ## Added 2026-12-04
 
 - [MiniMax M4 API availability, planned weights, and inference hardware](2026-minimax-m4-api-and-weights-release.md) — Reporting and official MiniMax sources. API access, planned weights, and non-NVIDIA inference.
