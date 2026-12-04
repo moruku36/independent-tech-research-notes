@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-05
+
+- [OpenAI’s three sources of evidence for measuring alignment](2026-openai-alignment-measurement-evidence.md) — OpenAI research article. Static evaluations, training and deployment observations, and adversarial auditing.
+
 ## Added 2026-12-02
 
 - [ChainVul and root-cause evidence in vulnerability report assessment](2026-chainvul-root-cause-assessment.md) — arXiv v1. Reference annotations, agreement with human graders, and detection metrics.

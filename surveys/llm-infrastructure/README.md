@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-05
+
+- [GKE self-service scaling to 5,000 nodes](2026-gke-self-service-5000-node-scaling.md) — Google Cloud announcement and docs. Cluster requirements, control-plane sizing, and node readiness.
+
 ## Added 2026-12-04
 
 - [NVIDIA and SpaceX’s Kyber Galaxy orbital computing design](2026-nvidia-spacex-kyber-galaxy-orbital-computing.md) — Reporting and NVIDIA sources. Satellite hardware, radiative cooling, and the 2027 launch plan.

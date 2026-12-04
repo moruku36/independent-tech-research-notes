@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-05追加
+
+- [OpenAIのアラインメント測定と3種類の証拠](2026-openai-alignment-measurement-evidence.ja.md) — OpenAIの研究解説。固定評価、訓練・実環境の観測、敵対的監査と一般化の限界。
+
 ## 2026-12-02追加
 
 - [ChainVulで根本原因の注釈と脆弱性報告の採点を読む](2026-chainvul-root-cause-assessment.ja.md) — arXiv v1。参照注釈、人手採点との一致率、検出性能の指標。
