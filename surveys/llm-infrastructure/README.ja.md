@@ -7,6 +7,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-05追加
 
+- [Microsoft CatapultによるBingランキングのFPGA高速化](2014-microsoft-catapult-bing-fpga-ranking.ja.md) — Qiitaの解説とISCA 2014原論文。ランキングの処理範囲、p95遅延と処理量、障害時の再構成。
 - [GKEの5,000ノードまでのセルフサービス拡張](2026-gke-self-service-5000-node-scaling.ja.md) — Google Cloudの発表と公式文書。構成要件、制御プレーン、ノードがReadyになるまでの時間。
 
 ## 2026-12-04追加
