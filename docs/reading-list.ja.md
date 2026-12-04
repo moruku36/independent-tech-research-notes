@@ -9,6 +9,7 @@
 
 ## 2026-12-05追加
 
+- [Microsoft CatapultによるBingランキングのFPGA高速化](../surveys/llm-infrastructure/2014-microsoft-catapult-bing-fpga-ranking.ja.md) — Qiitaの解説とISCA 2014原論文。ランキングの処理範囲、p95遅延と処理量、障害時の再構成。
 - [米ホワイトハウスの自主協定とフロンティアAI監査の実施目標](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.ja.md) — 報道と一次資料。社内チーム、外部監査人、技術統制、取締役会レビューの目標日。
 - [Progress Index v1で測る公開重みモデルの到達時期の差](../surveys/articles/2026-raschka-open-weight-progress-index-lag.ja.md) — Sebastian Raschkaの分析。公開時と観測時の日数差、Progress Index v1の尺度。
 - [GKEの5,000ノードまでのセルフサービス拡張](../surveys/llm-infrastructure/2026-gke-self-service-5000-node-scaling.ja.md) — Google Cloudの発表と公式文書。構成要件、制御プレーン、ノードがReadyになるまでの時間。

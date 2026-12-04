@@ -7,6 +7,7 @@
 
 ## 2026-12-05
 
+- [Microsoft CatapultによるBingランキングのFPGA高速化](../surveys/llm-infrastructure/2014-microsoft-catapult-bing-fpga-ranking.ja.md)
 - [米ホワイトハウスの自主協定とフロンティアAI監査の実施目標](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.ja.md)
 - [Progress Index v1で測る公開重みモデルの到達時期の差](../surveys/articles/2026-raschka-open-weight-progress-index-lag.ja.md)
 - [GKEの5,000ノードまでのセルフサービス拡張](../surveys/llm-infrastructure/2026-gke-self-service-5000-node-scaling.ja.md)
