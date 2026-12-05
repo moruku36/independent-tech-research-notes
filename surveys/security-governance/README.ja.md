@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-05追加
 
+- [Bill Gates氏が米議会に提案したAI政策の100日計画](2026-bill-gates-congress-ai-100-day-agenda.ja.md) — 公開書簡。行政サービスの実証、雇用への備え、先端モデルの監督、未成年者保護。
 - [米ホワイトハウスの自主協定とフロンティアAI監査の実施目標](2026-white-house-si-accord-audit-milestones.ja.md) — 報道と一次資料。社内チーム、外部監査人、技術統制、取締役会レビューの目標日。
 - [AWS IAMのエージェント・ワークロードIDプレビュー](2026-aws-iam-agent-workload-identity-preview.ja.md) — AWS公式資料。ロールと操作主体、短期資格情報、条件付き認可と監査。
 
