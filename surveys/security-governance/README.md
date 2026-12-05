@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-05
 
+- [Bill Gates’s proposed 100-day AI agenda for the U.S. Congress](2026-bill-gates-congress-ai-100-day-agenda.md) — Open letter. Public-service pilots, support for workers, frontier-model oversight, and protections for minors.
 - [The voluntary White House accord and frontier AI audit milestones](2026-white-house-si-accord-audit-milestones.md) — Reporting and primary sources. Internal teams, external auditors, technical controls, and board review.
 - [The AWS IAM preview for agent and workload identity](2026-aws-iam-agent-workload-identity-preview.md) — AWS documentation. IAM roles, caller identity, short-lived credentials, and auditability.
 

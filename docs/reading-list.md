@@ -9,6 +9,7 @@
 
 ## Added 2026-12-05
 
+- [Bill Gates’s proposed 100-day AI agenda for the U.S. Congress](../surveys/security-governance/2026-bill-gates-congress-ai-100-day-agenda.md) — Open letter. Public-service pilots, support for workers, frontier-model oversight, and protections for minors.
 - [Microsoft Catapult and FPGA acceleration for Bing ranking](../surveys/llm-infrastructure/2014-microsoft-catapult-bing-fpga-ranking.md) — Qiita explainer and ISCA 2014 paper. Ranking scope, p95 latency and throughput, and recovery.
 - [The voluntary White House accord and frontier AI audit milestones](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.md) — Reporting and primary sources. Internal teams, external auditors, technical controls, and board review.
 - [Measuring open-weight model release lags with Progress Index v1](../surveys/articles/2026-raschka-open-weight-progress-index-lag.md) — Sebastian Raschka’s analysis. Release-day and snapshot lags on the Progress Index v1 scale.

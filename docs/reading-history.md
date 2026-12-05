@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-05
 
+- [Bill Gates’s proposed 100-day AI agenda for the U.S. Congress](../surveys/security-governance/2026-bill-gates-congress-ai-100-day-agenda.md)
 - [Microsoft Catapult and FPGA acceleration for Bing ranking](../surveys/llm-infrastructure/2014-microsoft-catapult-bing-fpga-ranking.md)
 - [The voluntary White House accord and frontier AI audit milestones](../surveys/security-governance/2026-white-house-si-accord-audit-milestones.md)
 - [Measuring open-weight model release lags with Progress Index v1](../surveys/articles/2026-raschka-open-weight-progress-index-lag.md)
