@@ -1,4 +1,4 @@
-# Independent Tech Research Notes
+# Tech Research Notes
 
 [English](README.md) | **日本語**
 
